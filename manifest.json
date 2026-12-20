@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "hat.wifi-share",
+  "name": "Wi-Fi Share",
+  "version": "1.0.0",
+  "author": "hat",
+  "description": "Toggle sharing the connected Wi-Fi through a local hotspot",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Wi-Fi Share",
+    "description": "Toggle the local Wi-Fi sharing hotspot",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
